@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-02 00:58:03",
+ "generated_at": "2026-12-03 06:20:58",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -3611,21 +3611,21 @@
  ],
  "us": {
   "rating_value": 4.49,
-  "rating_count": 531,
+  "rating_count": 533,
   "hist": {
    "1": 45,
    "2": 13,
    "3": 3,
    "4": 25,
-   "5": 434
+   "5": 436
   },
-  "hist_sum": 520,
-  "hist_avg": 4.5192,
-  "snapshot_at": "2026-12-02 00:58:03",
-  "date": "2026-12-02"
+  "hist_sum": 522,
+  "hist_avg": 4.5211,
+  "snapshot_at": "2026-12-03 06:20:58",
+  "date": "2026-12-03"
  },
  "global": {
-  "rating_count": 531,
+  "rating_count": 533,
   "written_reviews": 522,
   "avg_from_reviews": 3.73,
   "hist_from_reviews": {
@@ -4638,6 +4638,11 @@
     "date": "2026-12-02",
     "rating_value": 4.49,
     "rating_count": 531
+   },
+   {
+    "date": "2026-12-03",
+    "rating_value": 4.49,
+    "rating_count": 533
    }
   ]
  },
@@ -4652,7 +4657,7 @@
  },
  "official": {
   "global_latest_avg": 3.62,
-  "avg28_daily_mean": 4.58,
+  "avg28_daily_mean": 4.61,
   "report_range": [
    "2026-08-01",
    "2026-11-25"
