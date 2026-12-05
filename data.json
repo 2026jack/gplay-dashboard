@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-04 09:41:16",
+ "generated_at": "2026-12-05 16:44:12",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2766,6 +2766,24 @@
    "s4": 0,
    "s5": 1,
    "total": 2
+  },
+  {
+   "date": "2026-12-02",
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 1,
+   "total": 1
+  },
+  {
+   "date": "2026-12-03",
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 1,
+   "total": 1
   }
  ],
  "version_global": [
@@ -3049,6 +3067,15 @@
    "total": 4
   },
   {
+   "version": "3.9.1",
+   "s1": 0,
+   "s2": 0,
+   "s3": 2,
+   "s4": 0,
+   "s5": 2,
+   "total": 4
+  },
+  {
    "version": "1.8.6",
    "s1": 0,
    "s2": 1,
@@ -3181,15 +3208,6 @@
    "s3": 0,
    "s4": 0,
    "s5": 2,
-   "total": 2
-  },
-  {
-   "version": "3.9.1",
-   "s1": 0,
-   "s2": 0,
-   "s3": 2,
-   "s4": 0,
-   "s5": 0,
    "total": 2
   },
   {
@@ -3764,31 +3782,31 @@
  ],
  "us": {
   "rating_value": 4.48,
-  "rating_count": 535,
+  "rating_count": 536,
   "hist": {
    "1": 47,
    "2": 15,
    "3": 3,
    "4": 25,
-   "5": 436
+   "5": 437
   },
-  "hist_sum": 526,
-  "hist_avg": 4.4981,
-  "snapshot_at": "2026-12-04 09:41:16",
-  "date": "2026-12-04"
+  "hist_sum": 527,
+  "hist_avg": 4.4991,
+  "snapshot_at": "2026-12-05 16:44:12",
+  "date": "2026-12-05"
  },
  "global": {
-  "rating_count": 535,
-  "written_reviews": 535,
-  "avg_from_reviews": 3.68,
+  "rating_count": 536,
+  "written_reviews": 537,
+  "avg_from_reviews": 3.69,
   "hist_from_reviews": {
    "1": 115,
    "2": 40,
    "3": 42,
    "4": 40,
-   "5": 298
+   "5": 300
   },
-  "hist_sum": 535
+  "hist_sum": 537
  },
  "overview": {
   "trend": [
@@ -4279,6 +4297,14 @@
    {
     "date": "2026-11-30",
     "avg": 3.62
+   },
+   {
+    "date": "2026-12-01",
+    "avg": 3.62
+   },
+   {
+    "date": "2026-12-02",
+    "avg": 3.63
    }
   ],
   "trend_us": [
@@ -4769,6 +4795,14 @@
    {
     "date": "2026-11-30",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-01",
+    "avg": 3.56
+   },
+   {
+    "date": "2026-12-02",
+    "avg": 3.57
    }
   ],
   "us_snapshot_history": [
@@ -4841,6 +4875,11 @@
     "date": "2026-12-04",
     "rating_value": 4.48,
     "rating_count": 535
+   },
+   {
+    "date": "2026-12-05",
+    "rating_value": 4.48,
+    "rating_count": 536
    }
   ]
  },
@@ -4854,11 +4893,11 @@
   "note": "global_default_rating 为后台『默认 Google Play 评分』= 全量(含纯打星)累计，仅后台可见，公开渠道无精确源；美国值已由美国区星级分布直方图每日自动精确计算，无需锚定"
  },
  "official": {
-  "global_latest_avg": 3.62,
-  "avg28_daily_mean": 4.55,
+  "global_latest_avg": 3.63,
+  "avg28_daily_mean": 4.6,
   "report_range": [
    "2026-08-01",
-   "2026-11-30"
+   "2026-12-02"
   ]
  },
  "daily_new_us": [
