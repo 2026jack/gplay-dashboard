@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-05 16:44:12",
+ "generated_at": "2026-12-06 16:29:47",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2782,8 +2782,17 @@
    "s2": 0,
    "s3": 0,
    "s4": 0,
-   "s5": 1,
-   "total": 1
+   "s5": 2,
+   "total": 2
+  },
+  {
+   "date": "2026-12-06",
+   "s1": 0,
+   "s2": 2,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "total": 2
   }
  ],
  "version_global": [
@@ -3049,6 +3058,15 @@
    "total": 5
   },
   {
+   "version": "3.9.1",
+   "s1": 0,
+   "s2": 0,
+   "s3": 2,
+   "s4": 0,
+   "s5": 3,
+   "total": 5
+  },
+  {
    "version": "2.1.4",
    "s1": 1,
    "s2": 0,
@@ -3064,15 +3082,6 @@
    "s3": 1,
    "s4": 1,
    "s5": 0,
-   "total": 4
-  },
-  {
-   "version": "3.9.1",
-   "s1": 0,
-   "s2": 0,
-   "s3": 2,
-   "s4": 0,
-   "s5": 2,
    "total": 4
   },
   {
@@ -3792,21 +3801,21 @@
   },
   "hist_sum": 527,
   "hist_avg": 4.4991,
-  "snapshot_at": "2026-12-05 16:44:12",
-  "date": "2026-12-05"
+  "snapshot_at": "2026-12-06 16:29:47",
+  "date": "2026-12-06"
  },
  "global": {
   "rating_count": 536,
-  "written_reviews": 537,
+  "written_reviews": 538,
   "avg_from_reviews": 3.69,
   "hist_from_reviews": {
    "1": 115,
    "2": 40,
    "3": 42,
    "4": 40,
-   "5": 300
+   "5": 301
   },
-  "hist_sum": 537
+  "hist_sum": 538
  },
  "overview": {
   "trend": [
@@ -4304,6 +4313,10 @@
    },
    {
     "date": "2026-12-02",
+    "avg": 3.63
+   },
+   {
+    "date": "2026-12-03",
     "avg": 3.63
    }
   ],
@@ -4803,6 +4816,10 @@
    {
     "date": "2026-12-02",
     "avg": 3.57
+   },
+   {
+    "date": "2026-12-03",
+    "avg": 3.57
    }
   ],
   "us_snapshot_history": [
@@ -4880,6 +4897,11 @@
     "date": "2026-12-05",
     "rating_value": 4.48,
     "rating_count": 536
+   },
+   {
+    "date": "2026-12-06",
+    "rating_value": 4.48,
+    "rating_count": 536
    }
   ]
  },
@@ -4897,7 +4919,7 @@
   "avg28_daily_mean": 4.6,
   "report_range": [
    "2026-08-01",
-   "2026-12-02"
+   "2026-12-03"
   ]
  },
  "daily_new_us": [
