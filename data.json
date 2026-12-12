@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-12 00:01:16",
+ "generated_at": "2026-12-12 23:18:49",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -3855,7 +3855,7 @@
   },
   "hist_sum": 536,
   "hist_avg": 4.4328,
-  "snapshot_at": "2026-12-12 00:01:16",
+  "snapshot_at": "2026-12-12 23:18:49",
   "date": "2026-12-12"
  },
  "global": {
@@ -4391,7 +4391,7 @@
    },
    {
     "date": "2026-12-08",
-    "avg": 3.63
+    "avg": 3.62
    }
   ],
   "trend_us": [
@@ -4905,15 +4905,15 @@
    },
    {
     "date": "2026-12-06",
-    "avg": 3.57
+    "avg": 3.56
    },
    {
     "date": "2026-12-07",
-    "avg": 3.57
+    "avg": 3.56
    },
    {
     "date": "2026-12-08",
-    "avg": 3.57
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5034,7 +5034,7 @@
   "note": "global_default_rating 为后台『默认 Google Play 评分』= 全量(含纯打星)累计，仅后台可见，公开渠道无精确源；美国值已由美国区星级分布直方图每日自动精确计算，无需锚定"
  },
  "official": {
-  "global_latest_avg": 3.63,
+  "global_latest_avg": 3.62,
   "avg28_daily_mean": 4.27,
   "report_range": [
    "2026-08-01",
