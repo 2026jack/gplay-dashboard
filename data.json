@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-12 23:18:49",
+ "generated_at": "2026-12-13 22:04:49",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2829,6 +2829,24 @@
    "s4": 0,
    "s5": 0,
    "total": 1
+  },
+  {
+   "date": "2026-12-12",
+   "s1": 0,
+   "s2": 1,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "total": 1
+  },
+  {
+   "date": "2026-12-13",
+   "s1": 1,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "total": 1
   }
  ],
  "version_global": [
@@ -3845,7 +3863,7 @@
  ],
  "us": {
   "rating_value": 4.42,
-  "rating_count": 543,
+  "rating_count": 544,
   "hist": {
    "1": 48,
    "2": 26,
@@ -3855,21 +3873,21 @@
   },
   "hist_sum": 536,
   "hist_avg": 4.4328,
-  "snapshot_at": "2026-12-12 23:18:49",
-  "date": "2026-12-12"
+  "snapshot_at": "2026-12-13 22:04:49",
+  "date": "2026-12-13"
  },
  "global": {
-  "rating_count": 543,
-  "written_reviews": 546,
+  "rating_count": 544,
+  "written_reviews": 547,
   "avg_from_reviews": 3.68,
   "hist_from_reviews": {
    "1": 115,
-   "2": 45,
+   "2": 46,
    "3": 42,
    "4": 40,
    "5": 304
   },
-  "hist_sum": 546
+  "hist_sum": 547
  },
  "overview": {
   "trend": [
@@ -4387,10 +4405,18 @@
    },
    {
     "date": "2026-12-07",
-    "avg": 3.63
+    "avg": 3.62
    },
    {
     "date": "2026-12-08",
+    "avg": 3.62
+   },
+   {
+    "date": "2026-12-09",
+    "avg": 3.62
+   },
+   {
+    "date": "2026-12-10",
     "avg": 3.62
    }
   ],
@@ -4914,6 +4940,14 @@
    {
     "date": "2026-12-08",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-09",
+    "avg": 3.56
+   },
+   {
+    "date": "2026-12-10",
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5021,6 +5055,11 @@
     "date": "2026-12-12",
     "rating_value": 4.42,
     "rating_count": 543
+   },
+   {
+    "date": "2026-12-13",
+    "rating_value": 4.42,
+    "rating_count": 544
    }
   ]
  },
@@ -5035,10 +5074,10 @@
  },
  "official": {
   "global_latest_avg": 3.62,
-  "avg28_daily_mean": 4.27,
+  "avg28_daily_mean": 4.11,
   "report_range": [
    "2026-08-01",
-   "2026-12-08"
+   "2026-12-10"
   ]
  },
  "daily_new_us": [
