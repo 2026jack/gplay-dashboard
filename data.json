@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-14 23:12:43",
+ "generated_at": "2026-12-16 03:58:49",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2856,6 +2856,15 @@
    "s4": 0,
    "s5": 0,
    "total": 1
+  },
+  {
+   "date": "2026-12-15",
+   "s1": 0,
+   "s2": 0,
+   "s3": 1,
+   "s4": 0,
+   "s5": 0,
+   "total": 1
   }
  ],
  "version_global": [
@@ -3871,32 +3880,32 @@
   }
  ],
  "us": {
-  "rating_value": 4.42,
-  "rating_count": 545,
+  "rating_value": 4.39,
+  "rating_count": 547,
   "hist": {
-   "1": 48,
+   "1": 52,
    "2": 26,
    "3": 4,
    "4": 26,
-   "5": 433
+   "5": 431
   },
-  "hist_sum": 537,
-  "hist_avg": 4.4339,
-  "snapshot_at": "2026-12-14 23:12:43",
-  "date": "2026-12-14"
+  "hist_sum": 539,
+  "hist_avg": 4.4063,
+  "snapshot_at": "2026-12-16 03:58:49",
+  "date": "2026-12-16"
  },
  "global": {
-  "rating_count": 545,
-  "written_reviews": 548,
-  "avg_from_reviews": 3.68,
+  "rating_count": 547,
+  "written_reviews": 549,
+  "avg_from_reviews": 3.67,
   "hist_from_reviews": {
-   "1": 116,
+   "1": 117,
    "2": 46,
    "3": 42,
    "4": 40,
    "5": 304
   },
-  "hist_sum": 548
+  "hist_sum": 549
  },
  "overview": {
   "trend": [
@@ -4427,6 +4436,14 @@
    {
     "date": "2026-12-10",
     "avg": 3.62
+   },
+   {
+    "date": "2026-12-11",
+    "avg": 3.62
+   },
+   {
+    "date": "2026-12-12",
+    "avg": 3.61
    }
   ],
   "trend_us": [
@@ -4957,6 +4974,14 @@
    {
     "date": "2026-12-10",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-11",
+    "avg": 3.56
+   },
+   {
+    "date": "2026-12-12",
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5074,6 +5099,11 @@
     "date": "2026-12-14",
     "rating_value": 4.42,
     "rating_count": 545
+   },
+   {
+    "date": "2026-12-16",
+    "rating_value": 4.39,
+    "rating_count": 547
    }
   ]
  },
@@ -5087,11 +5117,11 @@
   "note": "global_default_rating 为后台『默认 Google Play 评分』= 全量(含纯打星)累计，仅后台可见，公开渠道无精确源；美国值已由美国区星级分布直方图每日自动精确计算，无需锚定"
  },
  "official": {
-  "global_latest_avg": 3.62,
-  "avg28_daily_mean": 4.1,
+  "global_latest_avg": 3.61,
+  "avg28_daily_mean": 3.78,
   "report_range": [
    "2026-08-01",
-   "2026-12-10"
+   "2026-12-12"
   ]
  },
  "daily_new_us": [
@@ -6564,6 +6594,15 @@
   },
   {
    "date": "2026-12-13",
+   "s1": 1,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "total": 1
+  },
+  {
+   "date": "2026-12-14",
    "s1": 1,
    "s2": 0,
    "s3": 0,
