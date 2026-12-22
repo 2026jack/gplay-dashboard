@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-21 14:48:07",
+ "generated_at": "2026-12-22 15:16:17",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -3528,6 +3528,15 @@
    "total": 7
   },
   {
+   "version": "3.10.0",
+   "s1": 1,
+   "s2": 2,
+   "s3": 1,
+   "s4": 1,
+   "s5": 1,
+   "total": 6
+  },
+  {
    "version": "3.7.0",
    "s1": 1,
    "s2": 2,
@@ -3570,15 +3579,6 @@
    "s3": 0,
    "s4": 0,
    "s5": 4,
-   "total": 5
-  },
-  {
-   "version": "3.10.0",
-   "s1": 1,
-   "s2": 2,
-   "s3": 1,
-   "s4": 0,
-   "s5": 1,
    "total": 5
   },
   {
@@ -3925,22 +3925,22 @@
   }
  ],
  "us": {
-  "rating_value": 4.39,
-  "rating_count": 559,
+  "rating_value": 4.42,
+  "rating_count": 561,
   "hist": {
-   "1": 54,
+   "1": 48,
    "2": 26,
    "3": 4,
-   "4": 22,
-   "5": 444
+   "4": 26,
+   "5": 446
   },
   "hist_sum": 550,
-  "hist_avg": 4.4109,
-  "snapshot_at": "2026-12-21 14:48:07",
-  "date": "2026-12-21"
+  "hist_avg": 4.4473,
+  "snapshot_at": "2026-12-22 15:16:17",
+  "date": "2026-12-22"
  },
  "global": {
-  "rating_count": 559,
+  "rating_count": 561,
   "written_reviews": 562,
   "avg_from_reviews": 3.67,
   "hist_from_reviews": {
@@ -4513,6 +4513,10 @@
    {
     "date": "2026-12-18",
     "avg": 3.61
+   },
+   {
+    "date": "2026-12-19",
+    "avg": 3.61
    }
   ],
   "trend_us": [
@@ -5075,6 +5079,10 @@
    {
     "date": "2026-12-18",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-19",
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5222,6 +5230,11 @@
     "date": "2026-12-21",
     "rating_value": 4.39,
     "rating_count": 559
+   },
+   {
+    "date": "2026-12-22",
+    "rating_value": 4.42,
+    "rating_count": 561
    }
   ]
  },
@@ -5236,10 +5249,10 @@
  },
  "official": {
   "global_latest_avg": 3.61,
-  "avg28_daily_mean": 3.45,
+  "avg28_daily_mean": 3.4,
   "report_range": [
    "2026-08-01",
-   "2026-12-18"
+   "2026-12-19"
   ]
  },
  "daily_new_us": [
@@ -6761,6 +6774,15 @@
    "s2": 1,
    "s3": 0,
    "s4": 0,
+   "s5": 0,
+   "total": 1
+  },
+  {
+   "date": "2026-12-20",
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 1,
    "s5": 0,
    "total": 1
   }
