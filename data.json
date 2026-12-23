@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-22 15:16:17",
+ "generated_at": "2026-12-23 14:51:07",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2899,8 +2899,8 @@
    "s2": 0,
    "s3": 0,
    "s4": 1,
-   "s5": 0,
-   "total": 1
+   "s5": 1,
+   "total": 2
   }
  ],
  "version_global": [
@@ -2995,6 +2995,15 @@
    "total": 14
   },
   {
+   "version": "3.10.0",
+   "s1": 2,
+   "s2": 3,
+   "s3": 1,
+   "s4": 2,
+   "s5": 6,
+   "total": 14
+  },
+  {
    "version": "2.1.10",
    "s1": 2,
    "s2": 2,
@@ -3028,15 +3037,6 @@
    "s3": 1,
    "s4": 1,
    "s5": 8,
-   "total": 12
-  },
-  {
-   "version": "3.10.0",
-   "s1": 2,
-   "s2": 3,
-   "s3": 1,
-   "s4": 1,
-   "s5": 5,
    "total": 12
   },
   {
@@ -3936,21 +3936,21 @@
   },
   "hist_sum": 550,
   "hist_avg": 4.4473,
-  "snapshot_at": "2026-12-22 15:16:17",
-  "date": "2026-12-22"
+  "snapshot_at": "2026-12-23 14:51:07",
+  "date": "2026-12-23"
  },
  "global": {
   "rating_count": 561,
-  "written_reviews": 562,
+  "written_reviews": 564,
   "avg_from_reviews": 3.67,
   "hist_from_reviews": {
    "1": 120,
    "2": 47,
    "3": 43,
-   "4": 41,
-   "5": 311
+   "4": 42,
+   "5": 312
   },
-  "hist_sum": 562
+  "hist_sum": 564
  },
  "overview": {
   "trend": [
@@ -4516,6 +4516,10 @@
    },
    {
     "date": "2026-12-19",
+    "avg": 3.61
+   },
+   {
+    "date": "2026-12-20",
     "avg": 3.61
    }
   ],
@@ -5083,6 +5087,10 @@
    {
     "date": "2026-12-19",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-20",
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5235,6 +5243,11 @@
     "date": "2026-12-22",
     "rating_value": 4.42,
     "rating_count": 561
+   },
+   {
+    "date": "2026-12-23",
+    "rating_value": 4.42,
+    "rating_count": 561
    }
   ]
  },
@@ -5249,10 +5262,10 @@
  },
  "official": {
   "global_latest_avg": 3.61,
-  "avg28_daily_mean": 3.4,
+  "avg28_daily_mean": 3.41,
   "report_range": [
    "2026-08-01",
-   "2026-12-19"
+   "2026-12-20"
   ]
  },
  "daily_new_us": [
