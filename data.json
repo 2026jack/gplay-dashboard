@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-27 14:48:35",
+ "generated_at": "2026-12-28 15:40:48",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -3963,8 +3963,8 @@
   },
   "hist_sum": 551,
   "hist_avg": 4.4265,
-  "snapshot_at": "2026-12-27 14:48:35",
-  "date": "2026-12-27"
+  "snapshot_at": "2026-12-28 15:40:48",
+  "date": "2026-12-28"
  },
  "global": {
   "rating_count": 561,
@@ -4560,6 +4560,14 @@
    {
     "date": "2026-12-23",
     "avg": 3.61
+   },
+   {
+    "date": "2026-12-24",
+    "avg": 3.61
+   },
+   {
+    "date": "2026-12-25",
+    "avg": 3.61
    }
   ],
   "trend_us": [
@@ -5142,6 +5150,14 @@
    {
     "date": "2026-12-23",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-24",
+    "avg": 3.56
+   },
+   {
+    "date": "2026-12-25",
+    "avg": 3.56
    }
   ],
   "us_snapshot_history": [
@@ -5319,6 +5335,11 @@
     "date": "2026-12-27",
     "rating_value": 4.4,
     "rating_count": 561
+   },
+   {
+    "date": "2026-12-28",
+    "rating_value": 4.4,
+    "rating_count": 561
    }
   ]
  },
@@ -5336,7 +5357,7 @@
   "avg28_daily_mean": 3.22,
   "report_range": [
    "2026-08-01",
-   "2026-12-23"
+   "2026-12-25"
   ]
  },
  "daily_new_us": [
