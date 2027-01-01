@@ -1,6 +1,6 @@
 {
  "package": "com.lute.momcozy",
- "generated_at": "2026-12-31 15:38:41",
+ "generated_at": "2027-01-01 15:50:28",
  "start_date": "2026-09-22",
  "timezone": "Asia/Shanghai",
  "daily_new": [
@@ -2921,6 +2921,15 @@
    "total": 1
   },
   {
+   "date": "2026-12-29",
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 4,
+   "total": 4
+  },
+  {
    "date": "2026-12-30",
    "s1": 0,
    "s2": 0,
@@ -3139,6 +3148,15 @@
    "total": 7
   },
   {
+   "version": "3.11.0",
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 7,
+   "total": 7
+  },
+  {
    "version": "3.6.0",
    "s1": 2,
    "s2": 2,
@@ -3280,15 +3298,6 @@
    "s3": 0,
    "s4": 0,
    "s5": 2,
-   "total": 3
-  },
-  {
-   "version": "3.11.0",
-   "s1": 0,
-   "s2": 0,
-   "s3": 0,
-   "s4": 0,
-   "s5": 3,
    "total": 3
   },
   {
@@ -3972,21 +3981,21 @@
   },
   "hist_sum": 556,
   "hist_avg": 4.4388,
-  "snapshot_at": "2026-12-31 15:38:41",
-  "date": "2026-12-31"
+  "snapshot_at": "2027-01-01 15:50:28",
+  "date": "2027-01-01"
  },
  "global": {
   "rating_count": 566,
-  "written_reviews": 565,
-  "avg_from_reviews": 3.68,
+  "written_reviews": 570,
+  "avg_from_reviews": 3.69,
   "hist_from_reviews": {
    "1": 119,
    "2": 47,
    "3": 44,
    "4": 42,
-   "5": 313
+   "5": 318
   },
-  "hist_sum": 565
+  "hist_sum": 570
  },
  "overview": {
   "trend": [
@@ -4589,6 +4598,10 @@
    {
     "date": "2026-12-28",
     "avg": 3.61
+   },
+   {
+    "date": "2026-12-29",
+    "avg": 3.62
    }
   ],
   "trend_us": [
@@ -5191,6 +5204,10 @@
    {
     "date": "2026-12-28",
     "avg": 3.56
+   },
+   {
+    "date": "2026-12-29",
+    "avg": 3.57
    }
   ],
   "us_snapshot_history": [
@@ -5388,6 +5405,11 @@
     "date": "2026-12-31",
     "rating_value": 4.42,
     "rating_count": 566
+   },
+   {
+    "date": "2027-01-01",
+    "rating_value": 4.42,
+    "rating_count": 566
    }
   ]
  },
@@ -5401,11 +5423,11 @@
   "note": "global_default_rating 为后台『默认 Google Play 评分』= 全量(含纯打星)累计，仅后台可见，公开渠道无精确源；美国值已由美国区星级分布直方图每日自动精确计算，无需锚定"
  },
  "official": {
-  "global_latest_avg": 3.61,
+  "global_latest_avg": 3.62,
   "avg28_daily_mean": 3.11,
   "report_range": [
    "2026-08-01",
-   "2026-12-28"
+   "2026-12-29"
   ]
  },
  "daily_new_us": [
